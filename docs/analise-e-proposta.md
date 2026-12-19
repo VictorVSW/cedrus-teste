@@ -28,7 +28,18 @@ Só a apresentação. Todo texto foi copiado literalmente (lista completa em inv
 
 **Técnica.** Imagens convertidas para WebP, texto alternativo, zoom liberado, menu móvel, navegação por teclado no carrossel. O formulário do teste não envia; no site final ele seria ligado ao contato@cedrus.com.br.
 
-## Imagens (versão 2)
-As fotos de banco (aperto de mãos, moedas com gráfico, horizonte de Nova York) saíram. No lugar entraram ilustrações em linha, desenhadas em código a partir do símbolo da Cedrus: a copa em leque de fios curvos vira o fundo do carrossel, e as faixas e os destaques usam o mesmo traço em cobre sobre marinho. Os endereços ganharam um mapa com a posição real de cada escritório por latitude e longitude, ligando Lisboa às quatro cidades brasileiras. Nada disso depende de licença de imagem nem de material da Cedrus.
+## Imagens (versão 3)
+As fotos de banco do site original (aperto de mãos, moedas com gráfico, horizonte de Nova York em preto e branco) foram trocadas por fotos do Unsplash, que permite uso comercial gratuito sem atribuição obrigatória. A seleção prioriza as cidades onde a Cedrus tem escritório: a Ponte Estaiada e o rio Pinheiros em São Paulo abrem o site, e a Ponte 25 de Abril em Lisboa ilustra o slide de alcance global. Uma versão anterior com ilustrações em linha e mapa dos escritórios foi descartada.
 
-Referências consultadas em 19/12/2026: a RGS Partners (rgspartners.com.br) usa tipografia grande sobre preto e arte abstrata em linhas, sem fotos de pessoas; a 44 Capital (44capital.com.br) usa uma foto de prédio corporativo de São Paulo em duotone azul.
+| Onde | Foto |
+|---|---|
+| Slide 1 | photo-1645918899630-85e2f3132a84 (Ponte Estaiada, São Paulo) |
+| Slide 2 | photo-1779700210487-a01758a3c55a (sala de reunião com vista da cidade) |
+| Slide 3 | photo-1758519289074-9de36003622b (dois executivos analisando gráficos) |
+| Slide 4 | photo-1558102400-72da9fdbecae (Ponte 25 de Abril, Lisboa) |
+| Parcerias | photo-1758518731706-be5d5230e5a5 (equipe em reunião) |
+| Investimento | photo-1486406146926-c627a92ad1ab (torres de vidro) |
+| Quem Somos | photo-1554168848-228452c09d60 (São Paulo e rio Pinheiros) |
+| Indicadores | photo-1764444218619-3dc7232b6192 (São Paulo ao entardecer) |
+
+Os códigos são os identificadores das fotos em images.unsplash.com.
