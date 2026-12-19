@@ -26,4 +26,9 @@ Só a apresentação. Todo texto foi copiado literalmente (lista completa em inv
 
 **Estrutura.** Home: carrossel com os quatro slides originais e botões, faixa de indicadores logo abaixo, bloco de 20 anos com as quatro áreas clicáveis (cada uma mostra quantos serviços tem e leva à seção), destaques de Parcerias e Investimento, endereços em grade. Quem Somos: texto em duas colunas, faixa de foto, missão em destaque. Produtos e Serviços: menu fixo das quatro áreas, cada área com contagem e lista em duas colunas. Contato: e-mail grande, formulário com os mesmos quatro campos, endereços. Faixa de chamada para contato antes do rodapé em todas as páginas.
 
-**Técnica.** Imagens convertidas para WebP (as imagens originais somam cerca de 11 MB; as do teste, cerca de 700 KB), texto alternativo, zoom liberado, menu móvel, navegação por teclado no carrossel. O formulário do teste não envia; no site final ele seria ligado ao contato@cedrus.com.br.
+**Técnica.** Imagens convertidas para WebP, texto alternativo, zoom liberado, menu móvel, navegação por teclado no carrossel. O formulário do teste não envia; no site final ele seria ligado ao contato@cedrus.com.br.
+
+## Imagens (versão 2)
+As fotos de banco (aperto de mãos, moedas com gráfico, horizonte de Nova York) saíram. No lugar entraram ilustrações em linha, desenhadas em código a partir do símbolo da Cedrus: a copa em leque de fios curvos vira o fundo do carrossel, e as faixas e os destaques usam o mesmo traço em cobre sobre marinho. Os endereços ganharam um mapa com a posição real de cada escritório por latitude e longitude, ligando Lisboa às quatro cidades brasileiras. Nada disso depende de licença de imagem nem de material da Cedrus.
+
+Referências consultadas em 19/12/2026: a RGS Partners (rgspartners.com.br) usa tipografia grande sobre preto e arte abstrata em linhas, sem fotos de pessoas; a 44 Capital (44capital.com.br) usa uma foto de prédio corporativo de São Paulo em duotone azul.
