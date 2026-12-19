@@ -137,6 +137,8 @@ nav.main a.seed{font-size:13px;color:var(--muted);border:1px solid var(--line);b
 .phead .wrap{padding-top:clamp(64px,9vw,104px);padding-bottom:clamp(56px,7vw,88px);position:relative;z-index:1}
 .phead h1{font-size:clamp(44px,6vw,72px);color:#fff}
 .phead .kick{color:#d9ad87}
+.phead.photo{background:var(--navy) var(--img) center/cover}
+.phead.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,22,58,.94) 0%,rgba(22,22,58,.8) 45%,rgba(22,22,58,.35) 100%)}
 .phead img.mark{position:absolute;right:-40px;top:50%;transform:translateY(-50%);height:140%;width:auto;opacity:.07;filter:brightness(0) invert(1)}
 
 /* quem somos */
@@ -280,14 +282,16 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);padding:20px 0;font-size
 
 <!-- SERVIÇOS -->
 <section class="view" id="v-servicos">
- <div class="phead"><img class="mark" src="assets/simbolo.png" alt=""><div class="wrap"><span class="kick">Cedrus Investimentos</span><h1>Produtos e Serviços</h1><p class="lead" style="color:rgba(255,255,255,.82);margin-top:22px">Na CEDRUS Investimentos, desenvolvemos uma ampla gama de produtos e serviços financeiros personalizados, voltados para atender às necessidades específicas de empresas e seus projetos de expansão, investimento ou reestruturação. Nossa abordagem é consultiva e estratégica, garantindo que cada solução seja alinhada aos objetivos e desafios únicos de nossos clientes.</p></div></div>
+ <div class="phead photo" style="--img:url(assets/slide-2.webp)"><div class="wrap"><span class="kick">Cedrus Investimentos</span><h1>Produtos e Serviços</h1><p class="lead" style="color:rgba(255,255,255,.82);margin-top:22px">Na CEDRUS Investimentos, desenvolvemos uma ampla gama de produtos e serviços financeiros personalizados, voltados para atender às necessidades específicas de empresas e seus projetos de expansão, investimento ou reestruturação. Nossa abordagem é consultiva e estratégica, garantindo que cada solução seja alinhada aos objetivos e desafios únicos de nossos clientes.</p></div></div>
  <div class="subnav"><div class="wrap" id="subnav"></div></div>
  <div class="wrap" id="svcList"></div>
+ <div class="photo-band" style="background-image:url(assets/slide-3.webp);background-position:center 35%" role="img" aria-label="Dois executivos analisando gráficos em um notebook"></div>
+ <div class="wrap" id="svcList2"></div>
 </section>
 
 <!-- CONTATO -->
 <section class="view" id="v-contato">
- <div class="phead"><img class="mark" src="assets/simbolo.png" alt=""><div class="wrap"><span class="kick">Contato</span><h1>Fale conosco</h1></div></div>
+ <div class="phead photo" style="--img:url(assets/slide-4.webp)"><div class="wrap"><span class="kick">Contato</span><h1>Fale conosco</h1></div></div>
  <section class="band">
   <div class="wrap contact">
    <div>
@@ -305,6 +309,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);padding:20px 0;font-size
    </form>
   </div>
  </section>
+ <div class="photo-band" style="background-image:url(assets/slide-1.webp);background-position:center 50%" role="img" aria-label="Ponte Estaiada e rio Pinheiros em São Paulo"></div>
  <section class="band alt">
   <div class="wrap"><h2 style="margin-bottom:40px">Nossos endereços</h2><div class="offices offs"></div></div>
  </section>
@@ -358,7 +363,8 @@ $('slides').innerHTML=slides.map((s,i)=>`<div class="slide" role="group" aria-la
 $('dots').innerHTML=slides.map((s,i)=>`<button aria-label="Ir para o slide ${i+1}"></button>`).join('');
 $('areas').innerHTML=areas.map(a=>`<a class="area" href="#servicos" data-go="${a.id}">${ic[a.id]}<h3>${a.t}${a.sub?` <small style="font-size:.7em;color:var(--muted)">${a.sub}</small>`:''}</h3><span>${a.items.length} serviços</span></a>`).join('');
 $('subnav').innerHTML=areas.map(a=>`<a href="#servicos" data-go="${a.id}">${a.t}</a>`).join('');
-$('svcList').innerHTML=areas.map(a=>`<section class="svc" id="area-${a.id}"><div>${ic[a.id].replace('<svg','<svg style="width:40px;height:40px;color:var(--cobre);margin-bottom:18px"')}<h2>${a.t}</h2>${a.sub?`<p style="color:var(--muted);margin-top:8px">${a.sub}</p>`:''}<span class="n">${a.items.length}<small>serviços</small></span></div><ul>${a.items.map(x=>`<li>${x}</li>`).join('')}</ul></section>`).join('');
+const svc=a=>`<section class="svc" id="area-${a.id}"><div>${ic[a.id].replace('<svg','<svg style="width:40px;height:40px;color:var(--cobre);margin-bottom:18px"')}<h2>${a.t}</h2>${a.sub?`<p style="color:var(--muted);margin-top:8px">${a.sub}</p>`:''}<span class="n">${a.items.length}<small>serviços</small></span></div><ul>${a.items.map(x=>`<li>${x}</li>`).join('')}</ul></section>`;
+$('svcList').innerHTML=areas.slice(0,2).map(svc).join('');$('svcList2').innerHTML=areas.slice(2).map(svc).join('');
 document.querySelectorAll('.offs').forEach(el=>el.innerHTML=offices.map(o=>`<div class="office"><h3>${pin}${o.c}</h3>${o.l.join('<br>')}<span class="cep">CEP ${o.cep}</span></div>`).join(''));
 
 /* carrossel */
